@@ -19,10 +19,11 @@ install.packages(
 
 | Package | Source Repository | Prebuilt Staticlibs | Ecosystem |
 | :--- | :--- | :--- | :--- |
-| `statoxide` | [EthanNOV56/r-statoxide](https://github.com/EthanNOV56/r-statoxide) | [v0.4.0 Release](https://github.com/EthanNOV56/r-statoxide/releases/tag/v0.4.0) | [EthanNOV56/StatOxide](https://github.com/EthanNOV56/StatOxide) |
+| `statoxide` | [EthanNOV56/r-statoxide](https://github.com/EthanNOV56/r-statoxide) | [v0.5.0 Release](https://github.com/EthanNOV56/r-statoxide/releases/tag/v0.5.0) | [EthanNOV56/StatOxide](https://github.com/EthanNOV56/StatOxide) |
 
 ## Links
 
 - **R-universe portal:** https://ethannov56.r-universe.dev
+- **Documentation & Verification Corpus:** https://statoxide.ethannov56.dev
 - **R bindings (`r-statoxide`):** https://github.com/EthanNOV56/r-statoxide
 - **Core Rust & Python workspace (`StatOxide`):** https://github.com/EthanNOV56/StatOxide
